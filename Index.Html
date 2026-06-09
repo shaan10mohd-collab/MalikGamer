@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MalikGamer Official</title>
+    <style>
+        /* Base Styling (Classic & Premium Dark Mode) */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: radial-gradient(circle at center, #111625 0%, #07090e 100%);
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Futuristic Container */
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.02);
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            max-width: 450px;
+            width: 90%;
+            animation: fadeIn 1.2s ease-in-out;
+            margin: 20px auto;
+        }
+
+        /* Channel Title (Metallic Silver & Glow) */
+        h1 {
+            font-size: 2.6rem;
+            margin: 0px 0 5px 0;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            background: linear-gradient(145deg, #ffffff 0%, #a1a8b8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+        }
+
+        .subtitle {
+            color: #6c757d;
+            font-size: 0.95rem;
+            margin-bottom: 35px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Link Cards */
+        .link-card {
+            background: rgba(255, 255, 255, 0.01);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: 16px;
+            padding: 22px;
+            margin-bottom: 25px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .link-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Hover Glowing Effects */
+        .yt-card:hover {
+            box-shadow: 0 0 25px rgba(255, 0, 0, 0.15);
+            border-color: rgba(255, 0, 0, 0.25);
+        }
+
+        .wa-card:hover {
+            box-shadow: 0 0 25px rgba(37, 211, 102, 0.15);
+            border-color: rgba(37, 211, 102, 0.25);
+        }
+
+        /* QR Code Styling */
+        .qr-code {
+            background: white;
+            padding: 10px;
+            border-radius: 12px;
+            display: inline-block;
+            margin-bottom: 18px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+            transition: transform 0.3s ease;
+        }
+
+        .qr-code:hover {
+            transform: scale(1.03);
+        }
+
+        .qr-code img {
+            display: block;
+            width: 140px;
+            height: 140px;
+        }
+
+        /* Interactive Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 14px;
+            font-size: 1.05rem;
+            font-weight: bold;
+            text-decoration: none;
+            color: white;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-youtube {
+            background: linear-gradient(45deg, #ff0000, #b30000);
+            box-shadow: 0 4px 15px rgba(255, 0, 0, 0.25);
+        }
+
+        .btn-youtube:hover {
+            background: linear-gradient(45deg, #b30000, #ff0000);
+            box-shadow: 0 6px 22px rgba(255, 0, 0, 0.45);
+        }
+
+        .btn-whatsapp {
+            background: linear-gradient(45deg, #25D366, #075E54);
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.25);
+        }
+
+        .btn-whatsapp:hover {
+            background: linear-gradient(45deg, #075E54, #25D366);
+            box-shadow: 0 6px 22px rgba(37, 211, 102, 0.45);
+        }
+
+        /* Reserves / Copyright Footer Text */
+        .reserves-text {
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: #4f5660;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 15px;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Malik Gamer</h1>
+        <div class="subtitle">Official Gaming Hub</div>
+
+        <div class="link-card yt-card">
+            <div class="qr-code">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.youtube.com/@MalikGamerOfficial0" alt="YouTube QR Code">
+            </div>
+            <a href="https://www.youtube.com/@MalikGamerOfficial0" target="_blank" class="btn btn-youtube">
+                Subscribe on YouTube
+            </a>
+        </div>
+
+        <div class="link-card wa-card">
+            <div class="qr-code">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://whatsapp.com/channel/0029Vb8mjvO1Hspy2iUaa90x" alt="WhatsApp QR Code">
+            </div>
+            <a href="https://whatsapp.com/channel/0029Vb8mjvO1Hspy2iUaa90x" target="_blank" class="btn btn-whatsapp">
+                Join WhatsApp Channel
+            </a>
+        </div>
+
+        <div class="reserves-text">
+            © 2026 MalikGamer. All Rights Reserved.
+        </div>
+    </div>
+
+</body>
+</html>
